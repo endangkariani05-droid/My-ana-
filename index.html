@@ -1,0 +1,74 @@
+<div class="container">
+  <header class="navbar">
+    <h2 id="logo">📚 BookSpace</h2>
+    <span class="brand">Perpustakaan Digital</span>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h1>Assalamualaikum Ahlan Wasahlan 👋</h1>
+      <p>Selamat datang di BookSpace. Temukan buku favoritmu!</p>
+    </section>
+
+    <section class="login-card" id="loginSection">
+      <h2>Login Pengguna</h2>
+      <input type="text" id="username" placeholder="Masukkan nama pengguna">
+      <input type="password" id="password" placeholder="Masukkan password">
+      <button class="login-btn" onclick="login()">Masuk</button>
+      <p id="loginMessage"></p>
+    </section>
+
+    <section id="bookSection" class="books-section" hidden>
+      <h2>📖 Koleksi Buku</h2>
+      <p>Pilih dan simpan buku favoritmu.</p>
+
+      <div class="book-list">
+        <div class="book">
+          <div class="cover">📕</div>
+          <h3>Laskar Pelangi</h3>
+          <p>Andrea Hirata</p>
+          <button class="save-btn" onclick="saveBook('Laskar Pelangi')">Simpan Buku</button>
+        </div>
+
+        <div class="book">
+          <div class="cover">📗</div>
+          <h3>Bumi</h3>
+          <p>Tere Liye</p>
+          <button class="save-btn" onclick="saveBook('Bumi')">Simpan Buku</button>
+        </div>
+
+        <div class="book">
+          <div class="cover">📘</div>
+          <h3>Filosofi Teras</h3>
+          <p>Henry Manampiring</p>
+          <button class="save-btn" onclick="saveBook('Filosofi Teras')">Simpan Buku</button>
+        </div>
+
+        <div class="book">
+          <div class="cover">📙</div>
+          <h3>Negeri 5 Menara</h3>
+          <p>Ahmad Fuadi</p>
+          <button class="save-btn" onclick="saveBook('Negeri 5 Menara')">Simpan Buku</button>
+        </div>
+
+        <div class="book">
+          <div class="cover">📔</div>
+          <h3>Atomic Habits</h3>
+          <p>James Clear</p>
+          <button class="save-btn" onclick="saveBook('Atomic Habits')">Simpan Buku</button>
+        </div>
+      </div>
+
+      <div class="saved-section">
+        <h2>❤️ Buku Saya</h2>
+        <ul id="savedBooks"></ul>
+      </div>
+
+      <button class="logout-btn" onclick="logout()">Keluar</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 BookSpace - Perpustakaan Digital</p>
+  </footer>
+</div>
